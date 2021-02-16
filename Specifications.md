@@ -1,4 +1,4 @@
-# Spécifications
+# Website
 
 SkyCast est un site de création et de consultation de podcasts, à l'instar de Skyblog, mais en mieux.\
 Les podcasts Skycast sont de la forme :
